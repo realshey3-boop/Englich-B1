@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعلم Gerunds & Infinitives</title>
+    <style>
+        :root {
+            --primary: #00796B;
+            --secondary: #004D40;
+            --bg: #F4F7F6;
+            --text: #333;
+            --light-card: #FFFFFF;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .card {
+            background: var(--light-card);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border-right: 4px solid var(--primary);
+        }
+        h2 { color: var(--secondary); }
+        .importance {
+            background-color: #E0F2F1;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .rule-en {
+            direction: ltr;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 10px;
+            border-left: 3px solid #ccc;
+            margin: 10px 0;
+            font-family: monospace;
+            font-size: 1.1rem;
+        }
+        /* Interactive Section */
+        .interactive-box {
+            background: #fff3e0;
+            border-right: 4px solid #ff9800;
+            text-align: center;
+        }
+        input[type="text"] {
+            width: 80%;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            direction: ltr;
+        }
+        button {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { background-color: #e68a00; }
+        #feedback {
+            margin-top: 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            min-height: 24px;
+        }
+        .correct { color: #2e7d32; }
+        .error { color: #c62828; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>إتقان الـ Gerunds و Infinitives</h1>
+    <p>دليلك التفاعلي لفهم قواعد الأفعال في اللغة الإنجليزية</p>
+</header>
+
+<div class="container">
+    <div class="importance">
+        💡 لماذا هذا الدرس مهم؟<br>
+        في اللغة الإنجليزية، عندما يتبع فعل فعلاً آخر، فإن الفعل الثاني يجب أن يتخذ شكلاً معيناً (إما بإضافة ing، أو بسبقه بـ to، أو يبقى في المصدر). اختيار الشكل الخاطئ قد يجعل الجملة تبدو غير طبيعية أو يغير معناها تماماً. إتقان هذا الدرس سيجعل كتابتك وتحدثك أكثر احترافية ودقة.
+    </div>
+
+    <div class="card">
+        <h2>1. صيغة الـ Gerund (الفعل + ing)</h2>
+        <p>نستخدم هذه الصيغة في الحالات التالية:</p>
+        <ul>
+            <li><strong>بعد أفعال معينة:</strong> مثل (enjoy, fancy, discuss, dislike, finish, mind, suggest, recommend, keep, avoid).</li>
+            <div class="rule-en">Example: We finished preparing for the meeting.</div>
+            <li><strong>كبديل للاسم (الفاعل):</strong></li>
+            <div class="rule-en">Example: Swimming is very good exercise.</div>
+            <li><strong>بعد حروف الجر (Prepositions):</strong></li>
+            <div class="rule-en">Example: I drank a cup of coffee before leaving.</div>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>2. صيغة الـ Infinitive (to + الفعل)</h2>
+        <p>نستخدم هذه الصيغة في الحالات التالية:</p>
+        <ul>
+            <li><strong>بعد أفعال معينة:</strong> مثل (agree, ask, decide, help, plan, hope, learn, want, would like, promise).</li>
+            <div class="rule-en">Example: He decided to leave early.</div>
+            <li><strong>بعد العديد من الصفات:</strong> مثل (happy, right, wrong, careful, lucky, likely).</li>
+            <div class="rule-en">Example: She's pleased to have a new job.</div>
+            <li><strong>للتعبير عن الهدف أو الغاية (Purpose):</strong></li>
+            <div class="rule-en">Example: I came to London to study.</div>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>3. صيغة الـ Bare Infinitive (الفعل في المصدر بدون to)</h2>
+        <p>نستخدم هذه الصيغة:</p>
+        <ul>
+            <li><strong>بعد الأفعال الناقصة (Modal Verbs):</strong> مثل (can, could, will, would, may, might, shall, should, must). <i>استثناء: الفعل 'ought' يأخذ 'to'.</i></li>
+            <div class="rule-en">Example: You must try the new restaurant.</div>
+            <li><strong>بعد أفعال مثل let و make:</strong></li>
+            <div class="rule-en">Example: Let John do it.</div>
+        </ul>
+    </div>
+
+    <div class="card interactive-box">
+        <h2>🛠️ اختبر فهمك (المصحح الذكي)</h2>
+        <p>جرب كتابة جملة باللغة الإنجليزية باستخدام الأفعال التي تعلمتها (مثل: enjoy, decide, must, avoid, promise). وسيقوم الموقع بتصحيحها لك!</p>
+        
+        <input type="text" id="userInput" placeholder="مثال: Lamia enjoys reading books.">
+        <br>
+        <button onclick="checkGrammar()">تحقق من الجملة</button>
+        
+        <div id="feedback"></div>
+    </div>
+</div>
+
+<script>
+    function checkGrammar() {
+        const input = document.getElementById('userInput').value.trim().toLowerCase();
+        const feedbackEl = document.getElementById('feedback');
+        
+        if (input === "") {
+            feedbackEl.innerHTML = "<span class='error'>الرجاء كتابة جملة أولاً!</span>";
+            return;
+        }
+
+        // تنظيف النص لتحليله
+        const words = input.replace(/[.,!?]/g, '').split(/\s+/);
+        
+        // قوائم الأفعال بناء على الدرس
+        const gerundVerbs = ['enjoy', 'enjoys', 'fancy', 'discuss', 'dislike', 'finish', 'mind', 'suggest', 'recommend', 'keep', 'avoid', 'avoids'];
+        const infinitiveVerbs = ['agree', 'agrees', 'ask', 'decide', 'decides', 'plan', 'hope', 'learn', 'want', 'promise', 'promises'];
+        const modalVerbs = ['can', 'could', 'will', 'would', 'may', 'might', 'shall', 'should', 'must'];
+
+        let isCorrect = true;
+        let message = "جملة تبدو صحيحة مبدئياً! 👍";
+
+        for (let i = 0; i < words.length - 1; i++) {
+            let currentWord = words[i];
+            let nextWord = words[i+1];
+
+            // فحص أفعال الـ Gerund
+            if (gerundVerbs.includes(currentWord)) {
+                if (nextWord === 'to') {
+                    isCorrect = false;
+                    message = `خطأ: بعد الفعل '${currentWord}' يجب استخدام (verb-ing) وليس 'to'. جرب إزالة 'to' وإضافة ing للفعل الذي يليه.`;
+                    break;
+                } else if (!nextWord.endsWith('ing') && nextWord !== 'a' && nextWord !== 'the' && nextWord !== 'it' && nextWord !== 'that') {
+                    // تحقق مبسط للـ ing
+                    isCorrect = false;
+                    message = `تنبيه: عادةً الفعل الذي يأتي بعد '${currentWord}' يجب أن ينتهي بـ (ing). هل تأكدت من ذلك؟`;
+                    break;
+                }
+            }
+
+            // فحص أفعال الـ Infinitive
+            if (infinitiveVerbs.includes(currentWord)) {
+                if (nextWord.endsWith('ing')) {
+                    isCorrect = false;
+                    message = `خطأ: الفعل '${currentWord}' يأخذ بعده (to + verb) وليس (verb-ing).`;
+                    break;
+                } else if (nextWord !== 'to' && nextWord !== 'a' && nextWord !== 'the' && nextWord !== 'me' && nextWord !== 'him' && nextWord !== 'her' && nextWord !== 'us' && nextWord !== 'them') {
+                     isCorrect = false;
+                     message = `تنبيه: لا تنسَ إضافة 'to' بعد الفعل '${currentWord}'.`;
+                     break;
+                }
+            }
+
+            // فحص الأفعال الناقصة Modals
+            if (modalVerbs.includes(currentWord)) {
+                if (nextWord === 'to') {
+                    isCorrect = false;
+                    message = `خطأ: الفعل الناقص '${currentWord}' يأتي بعده الفعل في المصدر مباشرة بدون 'to'.`;
+                    break;
+                } else if (nextWord.endsWith('ing') || nextWord.endsWith('s')) {
+                    isCorrect = false;
+                    message = `خطأ: الفعل بعد '${currentWord}' يجب أن يكون في المصدر (بدون إضافات مثل ing أو s).`;
+                    break;
+                }
+            }
+        }
+
+        if (isCorrect) {
+            feedbackEl.innerHTML = `<span class="correct">${message}</span>`;
+        } else {
+            feedbackEl.innerHTML = `<span class="error">${message}</span>`;
+        }
+    }
+</script>
+
+</body>
+</html>
